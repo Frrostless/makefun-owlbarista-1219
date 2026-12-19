@@ -1,10 +1,11 @@
-"""First Shift, version 1: concentration.
+"""First Shift, version 2: asleep at the pour (champion).
 
-Composition cluster: sleepy focus. A tiny owl barista in a cafe
-apron, one eye half-shut and feathers ruffled, leans over a big
-ceramic mug with its tongue tip out in concentration, pouring a thin
-wobbly stream of steamed milk. The heart forming on the coffee is
-already drifting crooked, and the owl is far too sleepy to notice.
+Composition cluster: nodded off mid-pour. A tiny owl barista in a
+cafe apron has fallen asleep standing up, cheek resting on one
+wing, eyes fully shut, yet its other wing keeps pouring steamed
+milk into the big ceramic mug. The latte heart has come out
+hilariously crooked with a droopy lobe, and one drip escapes over
+the rim: the coffee is awake even if the barista is not.
 
 The picture ships in this repository as entry.png (1024x1024, under
 1 MiB); this program writes it to the output directory unchanged, so
